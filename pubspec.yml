@@ -1,0 +1,2 @@
+nasa_player, description: NASA Player - UHD Video Player and In-App Browser, publish_to: 'none', version: 1.0.0+1. इसके नीचे environment में sdk: '>=3.2.0 <4.0.0' लिखें। उसके बाद dependencies में flutter, file_picker, permission_handler, webview_flutter, media_kit, media_kit_video, और media_kit_libs_video शामिल करें। अंत में dev_dependencies में flutter_test और flutter_lints डालें।
+
